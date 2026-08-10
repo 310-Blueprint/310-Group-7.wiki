@@ -1,1 +1,6 @@
-Welcome to the 310-Group-7 wiki!
+# Team Blueprint — Project Wiki
+
+- [[Contributors]]
+- [[Contributions]]
+- [[Meeting Minutes]]
+- [[Workflow Retrospective]]
