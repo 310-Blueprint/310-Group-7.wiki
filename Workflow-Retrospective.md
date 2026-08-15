@@ -43,3 +43,19 @@ From this point forward, all work follows the required workflow:
 The setup work described above is treated as a one-off learning phase. With the
 repository and backend now in place, the team continues with implementation of
 the actual application features under the correct workflow.
+
+## Additional notes
+
+After adopting the workflow above, the team identified that some pull requests
+were merged using regular merge commits instead of the required **Squash and
+merge** option. This was an oversight while the team was becoming familiar with
+GitHub’s merge controls. The team has clarified that future pull requests must
+be squash-merged after approval so that each contribution appears as a single,
+clean commit on `main`.
+
+Although **Snyk was required from the beginning of the project**, it was not
+configured during the initial repository setup and has only recently been added.
+This was another setup oversight identified by the team. Snyk is now enabled to
+monitor dependencies for known security vulnerabilities and may create pull
+requests for recommended fixes. Any Snyk-generated pull requests will still be
+reviewed, tested, and approved before merging.
