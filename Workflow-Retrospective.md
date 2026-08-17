@@ -59,3 +59,5 @@ This was another setup oversight identified by the team. Snyk is now enabled to
 monitor dependencies for known security vulnerabilities and may create pull
 requests for recommended fixes. Any Snyk-generated pull requests will still be
 reviewed, tested, and approved before merging.
+
+While working on the application card component, the markdown file summarizing the changes made was not created before submitting the PR, as required by the team's workflow. This means the change is only documented through the commit history and PR description rather than the dedicated summary file. Going forward, a change-summary markdown file will be created for every issue before its PR is submitted, in line with the existing team workflow.
