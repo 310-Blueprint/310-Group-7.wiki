@@ -4,6 +4,16 @@ Weekly meeting notes for team Blueprint. Newest at the top.
 
 ---
 
+## Meeting — Monday 17 August 2026
+
+**Present:** Alyza, Julianne, Orion, Navini, Caitlin, Abbey
+
+- Discussed tickets for submission, focusing on the backend
+- Created and agreed on all the tickets are required for the final stretch, for documents, kanban board and login, as well as admin checks.
+
+
+---
+
 ## Meeting — Monday 10 August 2026
 
 **Present:** Alyza, Julianne, Orion, Navini, Caitlin, Abbey
@@ -39,8 +49,6 @@ Weekly meeting notes for team Blueprint. Newest at the top.
 - Settled on the project idea: an internship tracker.
 
 ---
-
-## Template for future meetings
 
 ```
 ## Meeting — [Weekday DD Month YYYY]
