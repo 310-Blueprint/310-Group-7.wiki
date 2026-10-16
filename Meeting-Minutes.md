@@ -49,7 +49,53 @@ Weekly meeting notes for team Blueprint. Newest at the top.
 - Settled on the project idea: an internship tracker.
 
 ---
+## A2 Meetings
+Starting from this point, team 6 takes over.
 
+## Meeting — Friday 2 October 2026
+
+**Present:** Taiki, Tony, Hanxiang, Susan, Jonathan, Raymond
+
+- Went over the A2 brief in detail, figuring out the intended workflow.
+- No tasks assigned yet as we are still deciding on a concrete workflow for this project.
+
+---
+
+---
+
+## Meeting — Thursday 15 October 2026
+
+**Present:** Taiki, Tony, Hanxiang, Susan, Jonathan, Raymond
+
+- After deciding on a workflow and confirming with Faith in the lecture, we have decided to assign tasks.
+  - Refactoring the fetching plan - Hanxiang
+  - Calendar view of applications - Raymond
+  - Task management - Tony
+  - Notifications - Taiki
+  - Job searching/filtering - Susan
+  - Job analytics - Jonathan
+- These tasks were assigned a deadline due next tuesday.
+
+---
+
+---
+
+## Meeting — Wednesday 14 October 2026
+
+**Present:** Taiki, Tony, Hanxiang, Susan, Jonathan, Raymond
+
+- Finishing up the previously assigned issues, we aimed to finish the rest of the previous group's roadmap.
+- We have assigned tasks to everyone according to the roadmap as of follows:
+  - Misc. bug fixes - Susan
+  - Housekeeping - Raymond
+  - Visual updates - Taiki
+  - Refactor greetings & celerbations - Tony
+  - Folder restructure - Jonathan
+  - Testing framework - Hanxiang
+  - Test cases - Everyone
+- This will be the last weekly meeting, so we have also decided to work on updating the wiki as a group after our issues are complete.
+
+---
 ```
 ## Meeting — [Weekday DD Month YYYY]
 
