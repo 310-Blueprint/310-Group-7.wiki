@@ -12,6 +12,12 @@ A record of what each team member has worked on. This page is updated as work pr
 | Julianne Gabas | julianne-gabas | jgab318 |
 | Navini Ariyasinghe | naviniii | kari487 |
 | Orion Lim | olim735 | olim735 | 
+| Taiki Yorifuji | Yorifuji-T | tyor819 |
+| Jonathan Wu | yrska | jwu867 |
+| Hanxiang Wang | GoldenKnight123 | hwan931 |
+| Tony Dang Tran | TonyDangTran | mdan759 |
+| Susan Shi | SuziUzi | sshi443 |
+| Raymond Wang | OveralZ | nway919 |
 
 
 ## Project setup
@@ -43,6 +49,13 @@ This work was completed during the initial setup phase, before the issue-linked 
 | SonarQube Setup | Orion | Setup Phase |
 | Tailwind CSS Setup | Abbey, Caitlin | #17, #23|
 
+## A2 Contributions
+Assume all issue numbers are for the forked repo.
+If the issue links back to the original repo, the local number is the one in parentheses.
+
+| Contribution | Members | Associated Issues |
+| --- | --- | --- |
+| Calendar page frontend, backend, and tests | Raymond | #58 (#1), #14, #34 |
 
 ## Code reviews
 
