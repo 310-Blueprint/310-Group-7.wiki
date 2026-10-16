@@ -61,8 +61,6 @@ Starting from this point, team 6 takes over.
 
 ---
 
----
-
 ## Meeting — Thursday 15 October 2026
 
 **Present:** Taiki, Tony, Hanxiang, Susan, Jonathan, Raymond
@@ -75,8 +73,6 @@ Starting from this point, team 6 takes over.
   - Job searching/filtering - Susan
   - Job analytics - Jonathan
 - These tasks were assigned a deadline due next tuesday.
-
----
 
 ---
 
