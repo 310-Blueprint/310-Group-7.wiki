@@ -56,6 +56,7 @@ If the issue links back to the original repo, the local number is the one in par
 | Contribution | Members | Associated Issues |
 | --- | --- | --- |
 | Calendar page frontend, backend, and tests | Raymond | #58 (#1), #14, #34 |
+| Deadline notifications, calendar button improvements, and login and document tests | Taiki | #3, #18, #25 |
 
 ## Code reviews
 
