@@ -58,6 +58,7 @@ If the issue links back to the original repo, the local number is the one in par
 | Calendar page frontend, backend, and tests | Raymond | #58 (#1), #14, #34 |
 | Deadline notifications, calendar button improvements, and login and document tests | Taiki | #3, #18, #25 |
 | Application fetching refactor, sonar and snyk CI setup, dashboard and document tests | Hanxiang | #4, #7, #29 |
+| Filter functionality on the dashboard page, Task list page tests, and beaver hand fix | Susan | #9, #11 |
 
 ## Code reviews
 
