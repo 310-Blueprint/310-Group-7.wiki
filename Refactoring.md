@@ -7,3 +7,14 @@ Therefore, the application fetching code was refactored to be broken down into m
 Another things we noticed during this refactor was that some information of the application like status and position was not given in the application object, so this was also changed to include such information as it could be useful for newer features.
 
 # What this improved
+## Calendar Page
+The calendar page had to sort applications by date, which benefitted a lot from this refactor.
+With the old implementation, the calendar page would have had to flatten the returned applications first, then sort it again by due date.
+With the new refactor, it can sort the applications immediately like so:
+```js
+fetchApplications()
+  .then((applications) => {
+  if (!cancelled) 
+    setItems(groupByDate(applications))
+  })
+```
