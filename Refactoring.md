@@ -4,6 +4,8 @@ Upon inspection of the code left behind. We realised that the application fetchi
 
 Therefore, the application fetching code was refactored to be broken down into multiple parts. A `fetchApplication` function that could fetch all applications and return it as a flat list, and then another function used to sort or group the applications as desired (to ensure functionality of legacy code). 
 
+In the future, any new feature is able to get a flat list of all applications and then adaptively choose or create any new method to group or sort the applications as desired, making it easier to implement functionality that requires retrieving applications.
+
 Another things we noticed during this refactor was that some information of the application like status and position was not given in the application object, so this was also changed to include such information as it could be useful for newer features.
 
 # What this improved
