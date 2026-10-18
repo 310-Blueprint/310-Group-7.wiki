@@ -24,7 +24,7 @@ Where `groupByDate()` is a function that sorts the flat list by application due 
 
 ## Tasklist Page
 
-When implementing the Task List feature, the refactoring highlighted the importance of separating data retrieval from how data is displayed. Although the Task List uses a separate database table, the Tasklist Page followed a similar approach by separating Supabase operations from the frontend components. 
+When implementing the Tasklist Page, the refactoring highlighted the importance of separating data retrieval from how data is displayed. Although the Task List uses a separate database table, the Tasklist Page followed a similar approach by separating Supabase operations from the frontend components. 
 
 This was particularly useful when implementing the Due Soon column. Unlike the other three columns, which group tasks by status, Due Soon needs to display tasks from multiple statuses based on their due dates. By keeping this calculation separate from the database operations, we could reuse the tasks already fetched and filter them without requiring another Supabase query.
 
