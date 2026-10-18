@@ -59,6 +59,7 @@ If the issue links back to the original repo, the local number is the one in par
 | Deadline notifications, calendar button improvements, and login and document tests | Taiki | #3, #18, #25, #37 |
 | Application fetching refactor, sonar and snyk CI setup, dashboard and document tests | Hanxiang | #4, #7, #29, #37 |
 | Filter functionality on the dashboard page, Task list page tests, and beaver hand fix | Susan | #9, #11, #37, #39 |
+| Analytics functionality, tests, documentation, and folder structure refactoring | Jonathan | #17, #32, #36 |
 
 ## Code reviews
 
