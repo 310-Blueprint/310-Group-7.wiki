@@ -3,4 +3,5 @@
 - [[Contributors]]
 - [[Contributions]]
 - [[Meeting Minutes]]
+- [[Refactoring]]
 - [[Workflow Retrospective]]
