@@ -32,7 +32,7 @@ This separation also made the Task List easier to maintain, as changes to how ta
 
 ## Analytics Page
 
-The Analytics page benefits as it can now pass a flat list of applications straight to `buildAnalyticsSummary()`, without any grouping or flattening first:
+The Analytics page benefits as it can now pass a flat list of applications straight to `buildAnalyticsSummary()` directly, without any grouping:
 
 ```js
 fetchApplications()
@@ -41,4 +41,4 @@ fetchApplications()
   })
 ```
 
-This mattered most for the funnel, which counts applications that have *reached* each stage, not just those at a stage, which cuts across board columns. Furthermore, by keeping `src/lib/analytics.js` free of React and Supabase, unit testing becomes much simpler.
+This mattered most for the funnel, which counts applications that have reached *or passed* each stage, and cuts across board columns. Furthermore, by keeping `src/lib/analytics.js` free of React and Supabase, unit testing becomes much simpler.
