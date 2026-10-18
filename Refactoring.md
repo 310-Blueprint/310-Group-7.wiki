@@ -20,4 +20,4 @@ fetchApplications()
     setItems(groupByDate(applications))
   })
 ```
-This results in faster processing in the calendar page.
+Where `groupByDate()` is a function that sorts the flat list by application due date. Before the refactor, there would have been another function before this one that flattened the fetched applications, slowing it down.
