@@ -29,3 +29,16 @@ When implementing the Tasklist Page, the refactoring highlighted the importance 
 This was particularly useful when implementing the Due Soon column. Unlike the other three columns, which group tasks by status, Due Soon needs to display tasks from multiple statuses based on their due dates. By keeping this calculation separate from the database operations, we could reuse the tasks already fetched and filter them without requiring another Supabase query.
 
 This separation also made the Task List easier to maintain, as changes to how tasks are displayed do not necessarily require changes to how they are retrieved or stored.
+
+## Analytics Page
+
+The Analytics page benefits as it can now pass a flat list of applications straight to `buildAnalyticsSummary()`, without any grouping or flattening first:
+
+```js
+fetchApplications()
+  .then((rows) => {
+    if (!cancelled) setApplications(rows)
+  })
+```
+
+This mattered most for the funnel, which counts applications that have *reached* each stage, not just those at a stage, which cuts across board columns. Furthermore, by keeping `src/lib/analytics.js` free of React and Supabase, unit testing becomes much simpler.
